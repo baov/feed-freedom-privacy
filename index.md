@@ -10,7 +10,8 @@ instagram.com. It is not affiliated with, endorsed by or sponsored by Meta or In
 ## What the extension processes, only on your device
 
 - **Page content**: it reads the Instagram page you have open in order to hide parts of it, and to show
-  your username and unread message count on its dashboard. Page content is not saved.
+  your username and unread message count on its dashboard. To show unread conversations first, it also
+  keeps the names of those conversations in memory while your inbox is open. Page content is not saved.
 - **Navigation state**: it keeps in the tab's `sessionStorage` your Instagram username, the paths of
   the profiles and saved items you displayed with the page number reached, the page to return to after a
   Story, and the account whose Stories you just requested. The browser clears it when the tab is closed.
@@ -46,7 +47,8 @@ d'instagram.com. Elle n'est ni affiliée à Meta ou à Instagram, ni approuvée 
 ## Ce que l'extension traite, uniquement sur votre appareil
 
 - **Contenu de la page** : elle lit la page Instagram ouverte pour en masquer des parties et pour afficher
-  votre nom d'utilisateur et le nombre de messages non lus. Ce contenu n'est pas enregistré.
+  votre nom d'utilisateur et le nombre de messages non lus. Pour montrer d'abord les conversations non lues,
+  elle garde aussi leur nom en mémoire tant que la messagerie est ouverte. Ce contenu n'est pas enregistré.
 - **État de navigation** : elle garde dans le `sessionStorage` de l'onglet votre nom d'utilisateur Instagram,
   les chemins des profils et des enregistrements que vous avez affichés avec le numéro de page atteint, la page où
   revenir après une Story et le compte dont vous venez de demander les Stories. Le navigateur l'efface à la
